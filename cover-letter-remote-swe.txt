@@ -1,0 +1,32 @@
+Subject: Application for Mid-Level / Senior Software Engineer (Remote Contractor) — Jepril Achapero
+
+Dear Hiring Manager,
+
+I'm writing to apply for the Mid-Level / Senior Software Engineer position. Below is the information you requested, along with some background on my experience.
+
+1. Resume / professional profile: 
+   Resume: https://drive.google.com/file/d/1PfzZbGJpSejlEwbPOLal-dcsZfUux5fW/view?usp=sharing
+
+2. GitHub / portfolio:
+   Portfolio: https://decamotana.github.io/ja-portfolio/
+   GitHub: https://github.com/decamotana
+
+3. Years of professional software engineering experience: 8+ years of commercial experience building and maintaining production web applications.
+
+4. Primary technology stack: Laravel and PHP, full-stack — backend development, database design, and front-end implementation. This includes SaaS platforms handling scheduling, appointments, and payment workflows, with REST APIs I've designed, built, and consumed, and integrations with third-party services such as PayPal, Authorize.Net, Square, Clover, CardPointe, FedEx, and GoHighLevel, including authentication and transactional data handling. I work regularly with MySQL and PostgreSQL (query optimization, joins, and aggregations for reporting), use Git for version control, and have experience deploying and maintaining applications on AWS EC2 behind Nginx, including DNS and CDN configuration. I've also worked directly with US and UK-based clients and remote teams for several years, so communicating in English and collaborating across time zones is already familiar to me.
+
+5. Short video introduction: 
+   Video Introduction: 
+
+6. Availability: I confirm I am available for 40 hours per week at $3,000 USD/month as an independent contractor.
+
+I'm comfortable working independently in a fully remote environment, and while my strongest stack is Laravel/PHP, I'm quick to pick up new tools and technologies as needed — especially with today's AI-assisted development tools, which let me ramp up on unfamiliar systems much faster while still maintaining proper testing and code quality.
+
+I'd welcome the opportunity to discuss how my experience could contribute to your team. Thank you for your time and consideration.
+
+Best regards,
+Jepril Achapero
+jeprilachapero@gmail.com
++63 910 928 8242
+LinkedIn: https://linkedin.com/in/jepril-achapero-1bbb81176
+GitHub: https://github.com/decamotana

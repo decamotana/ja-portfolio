@@ -1,0 +1,25 @@
+Subject: LARAVEL-DEV — Application for Web Developer (Jepril Achapero)
+
+Dear Hiring Manager,
+
+I'm writing to apply for the Full-Stack Developer role. I have 8+ years of commercial experience building and maintaining production web applications in Laravel and PHP, which lines up closely with the development side of this role, and I want to be upfront about where I stand on the support side as well.
+
+On the development side:
+- I've spent the last several years building full-stack Laravel/PHP applications end to end — backend, database design, and front-end — including SaaS platforms handling scheduling, appointments, and payment workflows.
+- I've designed, built, and consumed REST APIs and integrated numerous third-party services (PayPal, Authorize.Net, Square, Clover, CardPointe, FedEx, GoHighLevel, among others), including authentication and transactional data handling.
+- I work daily with MySQL and PostgreSQL, including query optimization, joins, and aggregations for reporting.
+- I use Git for version control and have experience deploying and maintaining applications on AWS EC2 behind Nginx, including DNS and CDN configuration.
+- I've worked directly with US and UK-based clients and remote teams for several years (Teacher's Learning Center, Ohio; a UK client via TD Software Services), so working with Australian clients and communicating fluently in English day-to-day is familiar territory.
+
+
+
+I've attached my CV, which includes links to several live production platforms I've built and maintained. My code and project history are also on GitHub: github.com/decamotana/ja-portfolio.
+
+I'd welcome the chance to discuss how my development background could fit the role, including how quickly I could ramp up on the support tooling. Thank you for your consideration.
+
+Best regards,
+Jepril Achapero
+jeprilachapero@gmail.com
++63 910 928 8242
+linkedin.com/in/jepril-achapero-1bbb81176
+github.com/decamotana
